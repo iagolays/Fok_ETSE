@@ -1,0 +1,11 @@
+# compilados
+*.o
+*.out
+a.out
+ArqComp/Practica1/acp1
+ArqComp/Practica1/ej1ArqComp
+ArqComp/Practica1/nose
+SOII/entrega_2/apartado1/consum
+SOII/entrega_2/apartado1/prod
+SOII/entrega_2/apartado2/consSem
+SOII/entrega_2/apartado2/prodSem
