@@ -1,0 +1,9 @@
+# compilados
+*.o
+build/
+main
+ejecutable
+clave
+lista-1
+usuario
+usuarios
