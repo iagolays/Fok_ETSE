@@ -11,6 +11,8 @@ Cada carpeta tiene su propio README con cómo fue la asignatura y avisos para qu
 | Arquitectura de Computadores | [`ArqComp/`](ArqComp) | Práctica 1: estudio de la jerarquía de memoria midiendo ciclos por acceso con distintos strides y tamaños, scripts de experimentos y resultados en CSV |
 | Sistemas Operativos II | [`SOII/`](SOII) | P1: scripts de Bash comentados · P2: productor-consumidor con memoria compartida (`mmap`) y semáforos POSIX · P4: paso de mensajes. Con informes |
 | Deseño de Software | [`DeSoft/`](DeSoft) | Resumen de patrones de diseño |
+| Programación II | [`ProgII/`](ProgII) | Ejercicios y prácticas en C: TADs, listas, colas, makefiles |
+| XeFe | [`XeFe/`](XeFe) | Hoja de fórmulas del tema 5, apuntes del tema 6 y opinión de la asignatura |
 
 ## Compilar
 
